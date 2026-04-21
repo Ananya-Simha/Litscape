@@ -1,0 +1,152 @@
+/* Buttons */
+button {
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.primary-button {
+  background-color: var(--accent-light);
+  color: var(--bg-dark);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.primary-button:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.text-button {
+  background: none;
+  border: none;
+  color: var(--text-main);
+  margin-right: 1.5rem;
+}
+
+.text-button:hover {
+  color: var(--text-muted);
+}
+
+/* The City Cards */
+.city-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.city-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-deep);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.city-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  /* Warm, vintage book page feel */
+  filter: sepia(40%) brightness(85%) contrast(110%);
+  transition: filter 0.5s ease;
+}
+
+.city-card:hover .city-image {
+  /* Reveal true colors softly on hover */
+  filter: sepia(0%) brightness(100%) contrast(110%);
+}
+
+.city-info {
+  padding: 1.5rem;
+}
+
+/* The Overlay Modal */
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+#overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.modal-container {
+  background-color: var(--bg-surface);
+  width: 90%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 4px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: var(--shadow-deep);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 1rem;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.5rem;
+}
+
+.icon-button:hover {
+  color: var(--accent-light);
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  padding: 0.8rem;
+  font-family: 'Inter', sans-serif;
+  border-radius: 2px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--text-muted);
+}

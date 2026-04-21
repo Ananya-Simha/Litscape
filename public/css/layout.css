@@ -1,0 +1,51 @@
+:root {
+  /* The Cozy Booknook Palette */
+  --bg-dark: #1e1a17; /* Deep espresso */
+  --bg-surface: #2a241f; /* Warm mahogany */
+  --text-main: #eae0d5; /* Soft parchment */
+  --text-muted: #a89b8c; /* Faded ink */
+  --accent-light: #d4a373; /* Warm amber / candlelight */
+  --shadow-deep: 0 8px 25px rgba(0, 0, 0, 0.7);
+  --border-subtle: rgba(212, 163, 115, 0.15); /* Slight amber tint */
+}
+
+body.dark-theme {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Global Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 5%;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(10, 10, 12, 0.8);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* The Main SPA Container */
+#app-content {
+  flex: 1;
+  padding: 4rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* City Grid Layout */
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}

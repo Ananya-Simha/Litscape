@@ -1,0 +1,31 @@
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  margin: 0;
+  color: var(--accent-light);
+  letter-spacing: 0.5px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-style: italic;
+}
+
+.fade-text {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+p {
+  color: var(--text-muted);
+}

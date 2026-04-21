@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LitScape | Discover Cities Through Books</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/typography.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body class="dark-theme">
+    <header class="site-header">
+      <div class="logo">LitScape.</div>
+      <nav>
+        <button id="nav-explore" class="text-button">Explore</button>
+        <button id="nav-add-book" class="primary-button">Suggest a Book</button>
+      </nav>
+    </header>
+
+    <main id="app-content">
+      <section class="loading-state">
+        <p class="fade-text">Entering the archives...</p>
+      </section>
+    </main>
+
+    <div id="overlay" class="hidden" aria-hidden="true">
+      <div class="modal-container">
+        <header class="modal-header">
+          <h2 id="modal-title"></h2>
+          <button id="close-modal" class="icon-button" aria-label="Close modal">
+            ×
+          </button>
+        </header>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
